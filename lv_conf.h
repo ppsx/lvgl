@@ -64,8 +64,7 @@
     #define LV_MEM_CUSTOM_ALLOC   heap_caps_malloc
     #define LV_MEM_CUSTOM_FREE    heap_caps_free
     #define LV_MEM_CUSTOM_REALLOC heap_caps_realloc
-#else       /*LV_MEM_CUSTOM*/
-    #define LV_MEM_CUSTOM_INCLUDE ""
+#endif      /*LV_MEM_CUSTOM*/
 
 /*Number of the intermediate memory buffer used during rendering and other internal processing mechanisms.
  *You will see an error log message if there wasn't enough buffers. */
